@@ -162,36 +162,36 @@
     <h2>Forms</h2>
     <p>forms are used to collect user input</p>
     <form method="post" action="">
-        <lable for="username">username:</lable>
+        <label for="username">username:</label>
         <input type="text" id="username" placeholder="username" required>
         <br />
-        <lable for="email">Email:</lable>
+        <label for="email">Email:</label>
         <input type="email" id="email" name="email" required placeholder="your email">
         <br />
-        <lable for="password">password:</lable>
+        <label for="password">password:</label>
         <input type="password" id="password" placeholder="password" required>
         <br />
 
-        <dev>
+        <div>
 
-            <lable for="gender">gender:</lable>
+            <label for="gender">gender:</label>
             <br />
-            <dev>
+            <div>
 
                 <input type="radio" id="male" name="gender" value="male" checked>
-                <lable for="male">Male</lable>
+                <label for="male">Male</label>
 
-            </dev>
+            </div>
             <br />
-            <dev>
+            <div>
                 <input type="radio" id="female" name="gender" value="female">
-                <lable for="female">Female</lable>
-            </dev>
-        </dev>
+                <label for="female">Female</label>
+            </div>
+        </div>
         <br />
-        <lable>submit</lable>
+        <label>submit</label>
         <input type="submit">
-        <lable for="reset">reset</lable>
+        <label for="reset">reset</label>
         <input type="reset" id="reset">
         <hr />
 
@@ -200,7 +200,7 @@
     <h2>select tag </h2>
     <p>select tag is used to create a drop-down list</p>
 
-    <lable for="books">Choose a book:</lable>
+    <label for="books">Choose a book:</label>
     <select name="books">
         <optgroup label="fiction">
             <option value=" book1">book1</option>
@@ -219,7 +219,7 @@
     <hr />
     <h2> datalist </h2>
     <p>datalist tag is used to create a list of options for an input field which can search in </p>
-    <input list="country " name="country" placeholder="choose your country">
+    <input list="country" name="country" placeholder="choose your country">
     <datalist id="country">
         <option value="USA">
         <option value="Canada">
