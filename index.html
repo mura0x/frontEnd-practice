@@ -162,26 +162,91 @@
     <h2>Forms</h2>
     <p>forms are used to collect user input</p>
     <form method="post" action="">
-        <lable>username:</lable>
-        <input type="text" placeholder="username" autofocus required>
+        <lable for="username">username:</lable>
+        <input type="text" id="username" placeholder="username" required>
         <br />
-        <lable>Email:</lable>
-        <input type="email" required placeholder="your email">
+        <lable for="email">Email:</lable>
+        <input type="email" id="email" name="email" required placeholder="your email">
         <br />
-        <lable>password:</lable>
-        <input type="password" placeholder="password" required>
+        <lable for="password">password:</lable>
+        <input type="password" id="password" placeholder="password" required>
+        <br />
+
+        <dev>
+
+            <lable for="gender">gender:</lable>
+            <br />
+            <dev>
+
+                <input type="radio" id="male" name="gender" value="male" checked>
+                <lable for="male">Male</lable>
+
+            </dev>
+            <br />
+            <dev>
+                <input type="radio" id="female" name="gender" value="female">
+                <lable for="female">Female</lable>
+            </dev>
+        </dev>
+        <br />
+        <lable>submit</lable>
         <input type="submit">
-        <lable>gender:</lable>
-        <input type="radio" name="gender" value="male"> Male
-        <input type="radio" name="gender" value="female"> Female
-        <lable>reset</lable>
-        <input type="reset">
+        <lable for="reset">reset</lable>
+        <input type="reset" id="reset">
         <hr />
 
     </form>
 
+    <h2>select tag </h2>
+    <p>select tag is used to create a drop-down list</p>
 
+    <lable for="books">Choose a book:</lable>
+    <select name="books">
+        <optgroup label="fiction">
+            <option value=" book1">book1</option>
+            <option value="book2">book2</option>
+            <option value="book3">book3</option>
+            <option value="book4">book4</option>
+        </optgroup>
+        <optgroup label="scince">
+            <option value="book5">book5</option>
+            <option value="book6">book6</option>
+        </optgroup>
+    </select>
 
+    <hr>
+    <textarea name="message" rows="4" cols="50" placeholder="write your message here"></textarea>
+    <hr />
+    <h2> datalist </h2>
+    <p>datalist tag is used to create a list of options for an input field which can search in </p>
+    <input list="country " name="country" placeholder="choose your country">
+    <datalist id="country">
+        <option value="USA">
+        <option value="Canada">
+        <option value="Mexico">
+    </datalist>
+    <hr>
+    <h2>wbr & bdi </h2>
+    <p>wbr tag is used to create a line break opportunity in a long word or URL</p>
+    <p>example: https://www.example.com/very/long/url/with/many/segments</p>
+    <p>example: https://www.example.com <wbr> /very/long/<wbr>url/with/many/segments this is wbr</p>
+    <p>bdi tag is used to isolate a part of text that might be formatted in a different direction from other text
+        outside it</p>
+    <p>bdi tag is useful when displaying user-generated content that may contain text in different languages or scripts
+    </p>
+    <p>example: <bdi>العربية</bdi>2 English</p>
+    <p>without bdi: العربية2 english</p>
+
+    <hr />
+    <h2>code</h2>
+    <p>code tag is used to display code snippets in a monospaced font</p>
+    <p>example: <code>console.log("hello world");</code></p>
+    <p>pre tag is used to display preformatted text in a monospaced font</p>
+    <p>example:
+    <pre>
+        printf("hello world\n");  jjjjdd
+                        ddddd
+    </pre>
 
 
 
