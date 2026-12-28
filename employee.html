@@ -13,28 +13,28 @@
     </header>
     <main>
         <section>
-            <label>Employee Registration</label>
+            <label for="registration">Employee Registration</label>
             <form>
                 <div>
-                    <label>Full Name:</label>
-                    <input type="text" name="fullname" required placeholder="enter your full name:">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" name="fullname" id="fullname" required placeholder="enter your full name:">
                 </div>
                 <div>
-                    <label>Email:</label>
-                    <input type="email" name="email" required placeholder="enter your email:">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" required placeholder="enter your email:">
                 </div>
                 <div>
-                    <label>Password:</label>
-                    <input type="password" name="password" required placeholder="enter your password:">
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password" required placeholder="enter your password:">
                 </div>
                 <div>
-                    <label>Employee Id:</label>
-                    <input type="number" name="employee_id" required placeholder="enter your employee id:">
-
+                    <label for="employee_id">Employee Id:</label>
+                    <input type="number" name="employee_id" id="employee_id" required
+                        placeholder="enter your employee id:">
                 </div>
                 <div>
-                    <label>Department:</label>
-                    <select name="department ">
+                    <label for="department">Department:</label>
+                    <select name="department" id="department">
                         <option value="HR">HR</option>
                         <option value="softwareengineer">Software Engineer</option>
                         <option value="It_Engineer">IT Engineer</option>
@@ -42,14 +42,15 @@
                     </select>
                 </div>
                 <div>
-                    <label>Gender:</label>
-                    <input type="radio" value="male" name="gender">Male
-                    <input type="radio" value="female" name="gender">Female
+                    <label for="gender">Gender:</label>
+                    <input type="radio" value="male" name="gender" id="male">
+                    <label for="male">Male</label>
+                    <input type="radio" value="female" name="gender" id="female">
+                    <label for="female">Female</label>
                 </div>
                 <div>
-                    <label>Submit:</label>
-                    <input type="submit" value="submit">
-
+                    <label for="submit">Submit:</label>
+                    <input type="submit" value="submit" id="submit">
                 </div>
 
 
